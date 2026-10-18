@@ -1,15 +1,14 @@
+class_name MainMenuUI
 extends Control
-
 
 @export var play_button: Button
 @export var quit_button: Button
-@onready var timer: Timer = Timer.new()
 
-func _ready():
-	Engine.time_scale = 1.0
+func _ready() -> void:
+	get_tree().paused = false
 
-func _on_quit_button_pressed():
-	get_tree().quit() 
+func _on_quit_button_pressed() -> void:
+	get_tree().quit()
 
-func _on_play_button_pressed():
+func _on_play_button_pressed() -> void:
 	Loader.load_scene(Loader.Scene.LOADING_SCENE)

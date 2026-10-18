@@ -1,14 +1,15 @@
+class_name StoveBurnWarningUI
 extends Sprite3D
 
 @export var stove_counter: StoveCounter
 
-func _ready():
+func _ready() -> void:
+	if has_node("SubViewport"):
+		texture = $SubViewport.get_texture()
 	hide()
 
-func _on_stove_counter_progress_changed(progress_normalized):
+func _on_stove_counter_progress_changed(progress_normalized: float) -> void:
+	if not stove_counter:
+		return
 	var burn_show_progress_amount: float = 0.5
-	var _show: bool = stove_counter.is_fried() and progress_normalized >= burn_show_progress_amount
-	if _show:
-		show()
-	else:
-		hide()
+	visible = stove_counter.is_fried() and progress_normalized >= burn_show_progress_amount

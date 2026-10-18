@@ -21,9 +21,6 @@ shader_parameter/Texture2DParameter = ExtResource("6_tw6mu")
 material = SubResource("ShaderMaterial_s5tn0")
 size = Vector2(1, 1)
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_7fuh3"]
-viewport_path = NodePath("DeliveryResultTexture/SubViewport")
-
 [sub_resource type="LabelSettings" id="LabelSettings_mjcpm"]
 font_size = 80
 outline_size = 12
@@ -150,7 +147,6 @@ skeleton = NodePath("../KitchenObjectParent")
 [node name="DeliveryResultTexture" type="Sprite3D" parent="." index="5"]
 transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, 1.54121, 3, -0.913054)
 billboard = 1
-texture = SubResource("ViewportTexture_7fuh3")
 
 [node name="SubViewport" type="SubViewport" parent="DeliveryResultTexture" index="0"]
 transparent_bg = true

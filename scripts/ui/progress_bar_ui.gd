@@ -1,30 +1,22 @@
+class_name ProgressBarUI
 extends TextureProgressBar
 
-@export var has_progress_game_object: Node
-
-func _ready():
-	self.value = 0
+func _ready() -> void:
+	value = 0.0
 	hide()
 
-func _on_cutting_counter_progress_changed(progress_normalized):
+func _on_cutting_counter_progress_changed(progress_normalized: float) -> void:
 	_apply_progress(progress_normalized)
 
-func _on_stove_counter_progress_changed(progress_normalized):
+func _on_stove_counter_progress_changed(progress_normalized: float) -> void:
 	_apply_progress(progress_normalized)
 
-func _on_progress_handler_progress_changed(progress_normalized):
+func _on_progress_handler_progress_changed(progress_normalized: float) -> void:
 	_apply_progress(progress_normalized)
 
-func _apply_progress(progress_normalized) -> void:
-	if progress_normalized == float(0) or progress_normalized == float(1):
+func _apply_progress(progress_normalized: float) -> void:
+	if progress_normalized <= 0.0 or progress_normalized >= 1.0:
 		hide()
 	else:
 		show()
-	self.value = progress_normalized * 100
-
-
-func _show():
-	self.visible = true
-
-func _hide():
-	self.visible = false
+	value = progress_normalized * 100.0

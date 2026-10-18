@@ -21,9 +21,6 @@
 [ext_resource type="Script" uid="uid://bpg7ckqeyxsu6" path="res://scripts/ui/plate_icon_ui.gd" id="19_c8528"]
 [ext_resource type="PackedScene" uid="uid://bl1v2if06h0dw" path="res://scenes/ui/plate/icon_template.tscn" id="20_uy6gv"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_5fvvg"]
-viewport_path = NodePath("Sprite3D/SubViewport")
-
 [node name="Plate" type="Node3D"]
 script = ExtResource("1_df263")
 valid_kitchen_object_res_array = Array[ExtResource("2_ubypk")]([ExtResource("3_kbuds"), ExtResource("4_dtfn7"), ExtResource("5_nba8q"), ExtResource("6_t627c"), ExtResource("7_gi8ry"), ExtResource("8_6dqmq")])
@@ -38,7 +35,6 @@ plate_kitchen_object = NodePath("..")
 [node name="Sprite3D" type="Sprite3D" parent="."]
 transform = Transform3D(0.16, 0, 0, 0, 0.16, 0, 0, 0, 0.16, 0, 1, 0)
 billboard = 1
-texture = SubResource("ViewportTexture_5fvvg")
 
 [node name="SubViewport" type="SubViewport" parent="Sprite3D"]
 transparent_bg = true

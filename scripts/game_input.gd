@@ -1,63 +1,91 @@
+class_name GameInputHandler
 extends Node
 
-# Declare the signal
-signal interact_pressed()
-signal interact_alternate_pressed()
-signal pause_pressed()
+signal interact_pressed
+signal interact_alternate_pressed
+signal pause_pressed
 
-const keymaps_path = "user://keymaps.dat"
-var keymaps: Dictionary
+const SETTINGS_FILE_PATH: String = "user://settings.cfg"
+
+var keymaps: Dictionary = {}
 
 func _ready() -> void:
-	# First we create the keymap dictionary on startup with all
-	# the keymap actions we have.
-	for action in InputMap.get_actions():
-		if InputMap.action_get_events(action).size() != 0:
-			keymaps[action] = InputMap.action_get_events(action)[0]
+	process_mode = Node.PROCESS_MODE_ALWAYS
+	_populate_default_keymaps()
 	load_keymap()
 
 func get_movement_vector_normalized() -> Vector3:
-	var input_vector: Vector3 = Vector3.ZERO
-	
-	if Input.is_action_pressed("Up"):
-		input_vector.z -= 1
-	if Input.is_action_pressed("Down"):
-		input_vector.z += 1
-	if Input.is_action_pressed("Left"):
-		input_vector.x -= 1
-	if Input.is_action_pressed("Right"):
-		input_vector.x += 1
-	
-	input_vector = input_vector.normalized()
-	
-	return input_vector
+	var input_2d := Input.get_vector("Left", "Right", "Up", "Down")
+	return Vector3(input_2d.x, 0.0, input_2d.y)
 
-func _input(_event):
-	if Input.is_action_just_pressed("Interact"):
-		#emit_signal("interact_pressed")  # Emit the signal when the interact action is pressed
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("Interact"):
 		interact_pressed.emit()
-
-	if Input.is_action_just_pressed("InteractAlternate"):
+	if event.is_action_pressed("InteractAlternate"):
 		interact_alternate_pressed.emit()
-
-	if Input.is_action_just_pressed("Pause"):
+	if event.is_action_pressed("Pause"):
 		pause_pressed.emit()
 
-func load_keymap() -> void:
-	if not FileAccess.file_exists(keymaps_path):
-		save_keymap() # There is no save file yet, so let's create one.
+func remap_action(action_name: String, new_event: InputEvent) -> void:
+	if not InputMap.has_action(action_name):
 		return
-	var file = FileAccess.open(keymaps_path, FileAccess.READ)
-	var temp_keymap = file.get_var(true) as Dictionary
-	file.close()
-	for action in keymaps.keys():
-		if temp_keymap.has(action):
-			keymaps[action] = temp_keymap[action]
+
+	var joypad_events: Array[InputEvent] = []
+	for ev: InputEvent in InputMap.action_get_events(action_name):
+		if not (ev is InputEventKey):
+			joypad_events.append(ev)
+
+	InputMap.action_erase_events(action_name)
+	InputMap.action_add_event(action_name, new_event)
+	for ev: InputEvent in joypad_events:
+		InputMap.action_add_event(action_name, ev)
+
+	keymaps[action_name] = new_event
+	save_keymap()
+
+func _populate_default_keymaps() -> void:
+	for action: StringName in InputMap.get_actions():
+		for ev: InputEvent in InputMap.action_get_events(action):
+			if ev is InputEventKey:
+				keymaps[action] = ev
+				break
+
+func load_keymap() -> void:
+	var config := ConfigFile.new()
+	var err := config.load(SETTINGS_FILE_PATH)
+	if err != OK or not config.has_section("input"):
+		return
+
+	for action: String in config.get_section_keys("input"):
+		if not InputMap.has_action(action):
+			continue
+		var key_string: String = config.get_value("input", action, "")
+		var keycode := OS.find_keycode_from_string(key_string)
+		if keycode != KEY_NONE:
+			var new_event := InputEventKey.new()
+			new_event.physical_keycode = keycode
+
+			var joypad_events: Array[InputEvent] = []
+			for ev: InputEvent in InputMap.action_get_events(action):
+				if not (ev is InputEventKey):
+					joypad_events.append(ev)
+
 			InputMap.action_erase_events(action)
-			InputMap.action_add_event(action, keymaps[action])
+			InputMap.action_add_event(action, new_event)
+			for ev: InputEvent in joypad_events:
+				InputMap.action_add_event(action, ev)
+			keymaps[action] = new_event
 
 func save_keymap() -> void:
-	# For saving the keymap, we just save the entire dictionary as a var.
-	var file := FileAccess.open(keymaps_path, FileAccess.WRITE)
-	file.store_var(keymaps, true)
-	file.close()
+	var config := ConfigFile.new()
+	config.load(SETTINGS_FILE_PATH)
+	for action: String in ["Up", "Down", "Left", "Right", "Interact", "InteractAlternate", "Pause"]:
+		if InputMap.has_action(action):
+			for ev: InputEvent in InputMap.action_get_events(action):
+				if ev is InputEventKey:
+					var code: Key = ev.physical_keycode if ev.physical_keycode != KEY_NONE else ev.keycode
+					config.set_value("input", action, OS.get_keycode_string(code))
+					break
+	var err := config.save(SETTINGS_FILE_PATH)
+	if err != OK:
+		push_error("Failed to save input config: %d" % err)

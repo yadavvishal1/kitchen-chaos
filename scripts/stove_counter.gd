@@ -1,4 +1,5 @@
-class_name StoveCounter extends BaseCounter
+class_name StoveCounter
+extends BaseCounter
 
 signal progress_changed(progress_normalized: float)
 signal state_changed(state: State)
@@ -7,34 +8,25 @@ enum State {IDLE, FRYING, FRIED, BURNED}
 
 @export var frying_recipe_res_array: Array[FryingRecipeResource] = []
 @export var burning_recipe_res_array: Array[BurningRecipeResource] = []
-@export var sound_manager:SoundManager
 
-var state:State
+var state: State = State.IDLE
 var _frying_recipe_res: FryingRecipeResource
 var _burning_recipe_res: BurningRecipeResource
 
-var frying_timer: float
-var burning_timer: float
+var frying_timer: float = 0.0
+var burning_timer: float = 0.0
 
-func _ready() -> void:
-	state = State.IDLE
-
-func _process(delta) -> void:
-	
+func _process(delta: float) -> void:
 	if kitchen_object != null:
 		match state:
-			State.IDLE:
-				pass
-
 			State.FRYING:
 				frying_timer += delta
-				var normalized_progress = float(frying_timer) / float(_frying_recipe_res.frying_timer_max)
-				progress_changed.emit(normalized_progress)  # Emit signal with progress
+				var normalized_progress := float(frying_timer) / float(_frying_recipe_res.frying_timer_max)
+				progress_changed.emit(normalized_progress)
 				if frying_timer > _frying_recipe_res.frying_timer_max:
 					kitchen_object.queue_free()
-					var new_kitchen_object:KitchenObject = KitchenObject.spawn(_frying_recipe_res.output, kitchen_object_parent)
+					var new_kitchen_object := KitchenObject.spawn(_frying_recipe_res.output, kitchen_object_parent)
 					kitchen_object = new_kitchen_object
-					print("Object Fried!")
 					state = State.FRIED
 					burning_timer = 0.0
 					_burning_recipe_res = _get_burning_recipe_res_with_input(kitchen_object.kitchen_object_res)
@@ -42,73 +34,54 @@ func _process(delta) -> void:
 
 			State.FRIED:
 				burning_timer += delta
-				var normalized_progress = float(burning_timer) / float(_burning_recipe_res.burning_timer_max)
-				progress_changed.emit(normalized_progress)  # Emit signal with progress
+				var normalized_progress := float(burning_timer) / float(_burning_recipe_res.burning_timer_max)
+				progress_changed.emit(normalized_progress)
 				if burning_timer > _burning_recipe_res.burning_timer_max:
 					kitchen_object.queue_free()
 					kitchen_object = null
-					var new_kitchen_object:KitchenObject = KitchenObject.spawn(_burning_recipe_res.output, kitchen_object_parent)
+					var new_kitchen_object := KitchenObject.spawn(_burning_recipe_res.output, kitchen_object_parent)
 					kitchen_object = new_kitchen_object
-					print("Object Burned!")
 					state = State.BURNED
 					state_changed.emit(state)
-					normalized_progress = 0.0
-					progress_changed.emit(normalized_progress)
+					progress_changed.emit(0.0)
 
-			State.BURNED:
+			State.IDLE, State.BURNED:
 				pass
 
 func interact(player: Player) -> void:
-	if !kitchen_object:
-		if player.picked_object:
-			if _has_recipe_with_input(player.picked_object.kitchen_object_res):
-				drop_kitchen_object(player)
-				_frying_recipe_res = _get_frying_recipe_res_with_input(kitchen_object.kitchen_object_res)
-				state = State.FRYING
-				frying_timer = 0.0
-				state_changed.emit(state)
-				var normalized_progress = float(frying_timer) / float(_frying_recipe_res.frying_timer_max)
-				progress_changed.emit(normalized_progress)  # Emit signal with progress
-
+	if not kitchen_object:
+		if player.picked_object and _has_recipe_with_input(player.picked_object.kitchen_object_res):
+			drop_kitchen_object(player)
+			_frying_recipe_res = _get_frying_recipe_res_with_input(kitchen_object.kitchen_object_res)
+			state = State.FRYING
+			frying_timer = 0.0
+			state_changed.emit(state)
+			progress_changed.emit(0.0)
 	else:
 		if player.picked_object != null:
 			if try_add_counter_object_to_player_plate(player):
 				state = State.IDLE
 				state_changed.emit(state)
-				var normalized_progress = 0.0
-				progress_changed.emit(normalized_progress)  # Emit signal with progress
-
+				progress_changed.emit(0.0)
 		else:
 			pick_up_kitchen_object(player)
 			state = State.IDLE
 			state_changed.emit(state)
-			var normalized_progress = 0.0
-			progress_changed.emit(normalized_progress)  # Emit signal with progress
-
-func _get_output_for_input(input_kitchen_object_res: KitchenObjectsResource) -> KitchenObjectsResource:
-	var frying_recipe_res: FryingRecipeResource = _get_frying_recipe_res_with_input(input_kitchen_object_res)
-	if frying_recipe_res != null:
-		return frying_recipe_res.output
-	else:
-		return null
+			progress_changed.emit(0.0)
 
 func _has_recipe_with_input(input_kitchen_object_res: KitchenObjectsResource) -> bool:
-	var frying_recipe_res: FryingRecipeResource = _get_frying_recipe_res_with_input(input_kitchen_object_res)
-	return frying_recipe_res != null
-
+	return _get_frying_recipe_res_with_input(input_kitchen_object_res) != null
 
 func _get_frying_recipe_res_with_input(input_kitchen_object_res: KitchenObjectsResource) -> FryingRecipeResource:
 	for frying_recipe_res: FryingRecipeResource in frying_recipe_res_array:
 		if frying_recipe_res.input == input_kitchen_object_res:
 			return frying_recipe_res
-
 	return null
 
 func _get_burning_recipe_res_with_input(input_kitchen_object_res: KitchenObjectsResource) -> BurningRecipeResource:
 	for burning_recipe_res: BurningRecipeResource in burning_recipe_res_array:
 		if burning_recipe_res.input == input_kitchen_object_res:
 			return burning_recipe_res
-
 	return null
 
 func is_fried() -> bool:

@@ -367,13 +367,11 @@ transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 4.5, 0
 [node name="TrashCounter" parent="Counters" unique_id=687430663 instance=ExtResource("12_bwwd4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, 2.5)
 
-[node name="StoveCounter" parent="Counters" unique_id=1083413821 node_paths=PackedStringArray("sound_manager") instance=ExtResource("13_4amid")]
+[node name="StoveCounter" parent="Counters" unique_id=1083413821 instance=ExtResource("13_4amid")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, -3.5)
-sound_manager = NodePath("../../SoundManager")
 
-[node name="StoveCounter2" parent="Counters" unique_id=1426423992 node_paths=PackedStringArray("sound_manager") instance=ExtResource("13_4amid")]
+[node name="StoveCounter2" parent="Counters" unique_id=1426423992 instance=ExtResource("13_4amid")]
 transform = Transform3D(2.98023e-08, 0, -1, 0, 1, 0, 1, 0, 2.98023e-08, 7.5, 0, 1)
-sound_manager = NodePath("../../SoundManager")
 
 [node name="PlatesCounter" parent="Counters" unique_id=121080133 instance=ExtResource("14_4gvbw")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 7.5, 0, -0.5)
@@ -477,7 +475,7 @@ texture_under = ExtResource("22_2mkem")
 texture_progress = ExtResource("23_nk032")
 texture_progress_offset = Vector2(3.69, 3.955)
 
-[node name="GameOverUI" type="Control" parent="CanvasLayer" unique_id=1500900817 node_paths=PackedStringArray("recipes_deivered_text")]
+[node name="GameOverUI" type="Control" parent="CanvasLayer" unique_id=1500900817 node_paths=PackedStringArray("recipes_delivered_text")]
 visible = false
 layout_mode = 3
 anchors_preset = 15
@@ -486,7 +484,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("24_gu67c")
-recipes_deivered_text = NodePath("Control2/RecipesDeliveredText2")
+recipes_delivered_text = NodePath("Control2/RecipesDeliveredText2")
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer/GameOverUI" unique_id=2079702312]
 layout_mode = 1
@@ -805,6 +803,7 @@ grow_vertical = 2
 text = "Esc"
 
 [node name="GamePauseUI" type="Control" parent="CanvasLayer" unique_id=2129714592 node_paths=PackedStringArray("main_menu_button", "resume_button", "options_ui")]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -887,6 +886,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_21xxt")
 text = "MAIN MENU"
 
 [node name="OptionsUI" type="Control" parent="CanvasLayer" unique_id=210346278 node_paths=PackedStringArray("sound_effect_button", "music_button", "close_button", "sound_manager", "music_manager")]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -1176,9 +1176,10 @@ grow_vertical = 2
 mouse_filter = 2
 texture = SubResource("GradientTexture2D_6ukrn")
 
-[node name="MusicManager" type="AudioStreamPlayer2D" parent="." unique_id=1981845135]
+[node name="MusicManager" type="AudioStreamPlayer" parent="." unique_id=1981845135]
 stream = ExtResource("30_7ans1")
 autoplay = true
+bus = &"Music"
 script = ExtResource("31_6qqxb")
 
 [node name="SoundManager" type="Node" parent="." unique_id=1568172192 groups=["sound_manager"]]

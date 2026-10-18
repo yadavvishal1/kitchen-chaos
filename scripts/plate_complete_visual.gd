@@ -1,12 +1,12 @@
+class_name PlateCompleteVisual
 extends Node3D
 
 @export var kitchen_object_res_kitchen_object_list: Array[KitchenObjectResKitchenObject]
-
 @export var plate_kitchen_object: PlateKitchenObject
 
-
-func on_ingredient_added(_kitchen_object_res):
-	for kitchen_object_res_kitchen_object in kitchen_object_res_kitchen_object_list:
-		if kitchen_object_res_kitchen_object.kitchen_object_res == _kitchen_object_res:
-			#print("Toggling visibility for:", kitchen_object.name)
-			get_node(kitchen_object_res_kitchen_object.kitchen_object).visible = true
+func on_ingredient_added(new_ingredient: KitchenObjectsResource) -> void:
+	for item: KitchenObjectResKitchenObject in kitchen_object_res_kitchen_object_list:
+		if item.kitchen_object_res == new_ingredient:
+			var node := get_node_or_null(item.kitchen_object)
+			if node:
+				node.visible = true

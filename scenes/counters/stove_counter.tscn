@@ -15,9 +15,6 @@
 [ext_resource type="Script" uid="uid://bc5vstd7c0tth" path="res://scripts/ui/stove_burn_warning_ui.gd" id="10_snsm0"]
 [ext_resource type="Script" uid="uid://b62hdbn5pm8e7" path="res://scripts/stove_counter_sound.gd" id="11_ngqow"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_hbwqw"]
-viewport_path = NodePath("ProgressBarUI/SubViewport")
-
 [sub_resource type="Animation" id="Animation_lqtap"]
 length = 0.001
 tracks/0/type = "value"
@@ -56,9 +53,6 @@ _data = {
 &"RESET": SubResource("Animation_lqtap"),
 &"stove_burn_flashing_bar_Flash": SubResource("Animation_7uwux")
 }
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_rb1xw"]
-viewport_path = NodePath("StoveBurnWarningUI/SubViewport")
 
 [sub_resource type="Animation" id="Animation_jcb2g"]
 length = 0.001
@@ -120,7 +114,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0542427, 1.456, -0.00235839
 [node name="ProgressBarUI" type="Sprite3D" parent="." index="4" node_paths=PackedStringArray("stove_counter", "animator")]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 2.5, 0)
 billboard = 2
-texture = SubResource("ViewportTexture_hbwqw")
 script = ExtResource("9_hgrqv")
 stove_counter = NodePath("..")
 animator = NodePath("AnimationPlayer")
@@ -139,7 +132,6 @@ libraries = {
 transform = Transform3D(0.13, 0, 0, 0, 0.13, 0, 0, 0, 0.093, 0, 3.06673, 0)
 modulate = Color(1, 1, 1, 0)
 billboard = 2
-texture = SubResource("ViewportTexture_rb1xw")
 script = ExtResource("10_snsm0")
 stove_counter = NodePath("..")
 
