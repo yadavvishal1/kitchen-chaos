@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b6tivgvw62ki8"]
 
 [ext_resource type="PackedScene" uid="uid://d2i33e88d6plv" path="res://scenes/counters/container_counter_cheese_main.tscn" id="1_ymwi2"]
-[ext_resource type="Texture2D" uid="uid://ccuvrpsvk27hg" path="res://Assets/Textures/Icons/Bread.png" id="2_kekdv"]
+[ext_resource type="Texture2D" uid="uid://cv3rd561t1y0h" path="res://assets/textures/icons/bread.png" id="2_kekdv"]
 [ext_resource type="Resource" uid="uid://jkx23srcilaj" path="res://resources/kitchen_objects_resources/bread.tres" id="2_oy0cu"]
 
 [node name="ContainerCounterBread" unique_id=589756417 instance=ExtResource("1_ymwi2")]

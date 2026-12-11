@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://g25smpy5k0kw" path="res://scripts/kitchen_object.gd" id="1_dbwdw"]
 [ext_resource type="Resource" uid="uid://ddncor0hfiaen" path="res://resources/kitchen_objects_resources/cabbage_slices.tres" id="2_b8sx5"]
-[ext_resource type="PackedScene" uid="uid://bf148xdknak0y" path="res://scenes/SceneVisuals/kitchen_objects_visuals/CabbageSliced_Visual.tscn" id="2_w5gxa"]
+[ext_resource type="PackedScene" uid="uid://bf148xdknak0y" path="res://scenes/scene_visuals/kitchen_objects_visuals/cabbage_sliced_visual.tscn" id="2_w5gxa"]
 
 [node name="CabbageSlices" type="Node3D" unique_id=1953409993]
 script = ExtResource("1_dbwdw")

@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://d2i33e88d6plv" path="res://scenes/counters/container_counter_cheese_main.tscn" id="1_tv8wc"]
 [ext_resource type="Resource" uid="uid://p72gnx0nummc" path="res://resources/kitchen_objects_resources/meat_patty_uncooked.tres" id="2_pj21l"]
-[ext_resource type="Texture2D" uid="uid://opqhtko6oc1s" path="res://Assets/Textures/Icons/MeatPattyUncooked.png" id="3_jhubv"]
+[ext_resource type="Texture2D" uid="uid://opqhtko6oc1s" path="res://assets/textures/icons/meat_patty_uncooked.png" id="3_jhubv"]
 
 [node name="ContainerCounterMeatPattyUncooked" unique_id=2143919666 instance=ExtResource("1_tv8wc")]
 kitchen_object_res = ExtResource("2_pj21l")

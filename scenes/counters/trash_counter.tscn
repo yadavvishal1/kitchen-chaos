@@ -2,8 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://dm4v65w4xeqo5" path="res://scenes/counters/base_counter.tscn" id="1_lskbi"]
 [ext_resource type="Script" uid="uid://bo23dbnslp0u5" path="res://scripts/counters/trash_counter.gd" id="2_s06vj"]
-[ext_resource type="PackedScene" uid="uid://ddvkh4n6kc2sf" path="res://scenes/SceneVisuals/CountersVisuals/TrashCounter_Visual.tscn" id="3_6uhbe"]
-[ext_resource type="Material" uid="uid://cxp0341xtep21" path="res://Assets/Materials/selected.tres" id="4_g561f"]
+[ext_resource type="PackedScene" uid="uid://ddvkh4n6kc2sf" path="res://scenes/scene_visuals/counters_visuals/trash_counter_visual.tscn" id="3_6uhbe"]
+[ext_resource type="Material" uid="uid://cxp0341xtep21" path="res://assets/materials/selected.tres" id="4_g561f"]
 
 [node name="TrashCounter" unique_id=74081441 node_paths=PackedStringArray("selected_counter_visual") instance=ExtResource("1_lskbi")]
 script = ExtResource("2_s06vj")

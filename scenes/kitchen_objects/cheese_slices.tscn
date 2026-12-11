@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://g25smpy5k0kw" path="res://scripts/kitchen_object.gd" id="1_gfj1p"]
 [ext_resource type="Resource" uid="uid://bmeana6ucnokf" path="res://resources/kitchen_objects_resources/cheese_slices_res.tres" id="2_gmfjn"]
-[ext_resource type="PackedScene" uid="uid://fy8ghbhetdje" path="res://scenes/SceneVisuals/kitchen_objects_visuals/CheeseSlices_Visual.tscn" id="2_xuaoa"]
+[ext_resource type="PackedScene" uid="uid://fy8ghbhetdje" path="res://scenes/scene_visuals/kitchen_objects_visuals/cheese_slices_visual.tscn" id="2_xuaoa"]
 
 [node name="CheeseSlices" type="Node3D" unique_id=208037740]
 script = ExtResource("1_gfj1p")

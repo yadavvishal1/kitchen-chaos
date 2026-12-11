@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://g25smpy5k0kw" path="res://scripts/kitchen_object.gd" id="1_sjmbw"]
 [ext_resource type="Resource" uid="uid://dqqk6djtbws4x" path="res://resources/kitchen_objects_resources/meat_patty_burned.tres" id="2_ji3f7"]
-[ext_resource type="PackedScene" uid="uid://cgy58y27xxvo6" path="res://scenes/SceneVisuals/kitchen_objects_visuals/MeatPattyBurned_Visual.tscn" id="3_i34a8"]
+[ext_resource type="PackedScene" uid="uid://cgy58y27xxvo6" path="res://scenes/scene_visuals/kitchen_objects_visuals/meat_patty_burned_visual.tscn" id="3_i34a8"]
 
 [node name="MeatPattyBurned" type="Node3D" unique_id=354531637]
 script = ExtResource("1_sjmbw")

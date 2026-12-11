@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://ccap4fndf8be1"]
 
 [ext_resource type="Script" uid="uid://g25smpy5k0kw" path="res://scripts/kitchen_object.gd" id="1_dryrc"]
-[ext_resource type="Texture2D" uid="uid://cio2u5wbubxo8" path="res://Assets/Meshes/textures/Cheese_AlbedoTransparency.png" id="1_wlqsl"]
-[ext_resource type="Texture2D" uid="uid://2o5mftqyawbo" path="res://Assets/Meshes/textures/Cheese_Normal.png" id="2_c6jf3"]
+[ext_resource type="Texture2D" uid="uid://cio2u5wbubxo8" path="res://assets/meshes/textures/cheese_albedo_transparency.png" id="1_wlqsl"]
+[ext_resource type="Texture2D" uid="uid://c54xehklwg1pt" path="res://assets/meshes/textures/cheese_normal.png" id="2_c6jf3"]
 [ext_resource type="Resource" uid="uid://b0hpu03x2v6dy" path="res://resources/kitchen_objects_resources/cheese_block_res.tres" id="2_oweur"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m06ob"]

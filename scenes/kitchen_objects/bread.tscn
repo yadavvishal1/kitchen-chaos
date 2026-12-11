@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://sdk0i6183yoi"]
 
 [ext_resource type="Script" uid="uid://g25smpy5k0kw" path="res://scripts/kitchen_object.gd" id="1_oaunv"]
-[ext_resource type="PackedScene" uid="uid://djrcnfn3nalo0" path="res://scenes/SceneVisuals/kitchen_objects_visuals/Bread_Visual.tscn" id="2_sc6qa"]
+[ext_resource type="PackedScene" uid="uid://m7i5mpaikjrg" path="res://scenes/scene_visuals/kitchen_objects_visuals/bread_visual.tscn" id="2_sc6qa"]
 [ext_resource type="Resource" uid="uid://jkx23srcilaj" path="res://resources/kitchen_objects_resources/bread.tres" id="2_schyh"]
 
 [node name="Bread" type="Node3D" unique_id=1749937574]

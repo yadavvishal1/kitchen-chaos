@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://klhgi22w35ah"]
 
 [ext_resource type="PackedScene" uid="uid://d2i33e88d6plv" path="res://scenes/counters/container_counter_cheese_main.tscn" id="1_ibtog"]
-[ext_resource type="Texture2D" uid="uid://blkdiy7jngajc" path="res://Assets/Textures/Icons/Tomato.png" id="2_6tco3"]
+[ext_resource type="Texture2D" uid="uid://dg5jpnjjly3pr" path="res://assets/textures/icons/tomato.png" id="2_6tco3"]
 
 [node name="ContainerCounterTomato" unique_id=925407230 instance=ExtResource("1_ibtog")]
 

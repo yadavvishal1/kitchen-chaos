@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="KitchenObjectsResource" format=3 uid="uid://bmeana6ucnokf"]
 
 [ext_resource type="Script" uid="uid://ddtsyp5t7rs05" path="res://scripts/resources/kitchen_objects_res.gd" id="1_iqigd"]
-[ext_resource type="Texture2D" uid="uid://285rhm7qrokf" path="res://Assets/Textures/Icons/CheeseSlice.png" id="1_q6do5"]
+[ext_resource type="Texture2D" uid="uid://285rhm7qrokf" path="res://assets/textures/icons/cheese_slice.png" id="1_q6do5"]
 
 [resource]
 script = ExtResource("1_iqigd")

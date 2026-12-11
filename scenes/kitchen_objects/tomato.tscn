@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://dnr5mexo7e3id"]
 
-[ext_resource type="Material" uid="uid://c2c3wb3ci73p8" path="res://Assets/Materials/Tomato.tres" id="1_1kv4s"]
+[ext_resource type="Material" uid="uid://cys8erykm1m78" path="res://assets/materials/tomato.tres" id="1_1kv4s"]
 [ext_resource type="Script" uid="uid://g25smpy5k0kw" path="res://scripts/kitchen_object.gd" id="1_6d5oe"]
 [ext_resource type="Resource" uid="uid://ds6i74361l4tm" path="res://resources/kitchen_objects_resources/tomato_res.tres" id="2_thh4w"]
 

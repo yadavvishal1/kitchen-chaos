@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://copd6s8ssajnn"]
 
 [ext_resource type="Script" uid="uid://b8spdql06ni4h" path="res://scripts/ui/main_menu_ui.gd" id="1_4t4da"]
-[ext_resource type="Material" uid="uid://cummbvn4ovj07" path="res://Assets/Materials/Floor.material" id="2_yrrvn"]
-[ext_resource type="PackedScene" uid="uid://bnj5dgsg8bvhn" path="res://scenes/Player/player_visuals.tscn" id="3_holwn"]
-[ext_resource type="Material" uid="uid://cjujhsnpth384" path="res://Assets/Materials/PlayerBody_Red.material" id="4_4b6b3"]
-[ext_resource type="Material" uid="uid://dg3byxcowpoqy" path="res://Assets/Materials/PlayerBody_Blue.material" id="4_ebkcx"]
-[ext_resource type="Material" uid="uid://dxmbf3d47u6xq" path="res://Assets/Materials/PlayerBody_Green.material" id="5_bwdys"]
-[ext_resource type="Texture2D" uid="uid://cy86ffhbn3p4a" path="res://Assets/Textures/KitchenChaosLogo.png" id="7_5t0ut"]
+[ext_resource type="Material" uid="uid://dwxonl2lqnkmw" path="res://assets/materials/floor.material" id="2_yrrvn"]
+[ext_resource type="PackedScene" uid="uid://bnj5dgsg8bvhn" path="res://scenes/player/player_visuals.tscn" id="3_holwn"]
+[ext_resource type="Material" uid="uid://cjujhsnpth384" path="res://assets/materials/player_body_red.material" id="4_4b6b3"]
+[ext_resource type="Material" uid="uid://dg3byxcowpoqy" path="res://assets/materials/player_body_blue.material" id="4_ebkcx"]
+[ext_resource type="Material" uid="uid://dxmbf3d47u6xq" path="res://assets/materials/player_body_green.material" id="5_bwdys"]
+[ext_resource type="Texture2D" uid="uid://cy86ffhbn3p4a" path="res://assets/textures/kitchen_chaos_logo.png" id="7_5t0ut"]
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_t2py2"]
 viewport_path = NodePath("TextureRect/SubViewport")

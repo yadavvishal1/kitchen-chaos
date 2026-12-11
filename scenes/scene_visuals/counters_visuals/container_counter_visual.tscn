@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://c5a72a38ulq6x"]
+
+[ext_resource type="PackedScene" uid="uid://dxa5nif7rpyui" path="res://assets/meshes/counter_solid.fbx" id="1_0rd6n"]
+[ext_resource type="Script" uid="uid://di1aqyfld6jm2" path="res://scripts/counters/container_counter_visual.gd" id="1_ks6j2"]
+[ext_resource type="PackedScene" uid="uid://2kbknhtwtn83" path="res://assets/meshes/counter_hole.fbx" id="2_q3sa4"]
+[ext_resource type="PackedScene" uid="uid://c25j4lc8a222e" path="res://assets/meshes/single_door.tscn" id="3_3g8va"]
+[ext_resource type="Texture2D" uid="uid://dmi7al4rol3fk" path="res://assets/textures/icons/cheese_block.png" id="4_2cnno"]
+[ext_resource type="Animation" uid="uid://7fqva4uqgohk" path="res://animations/container_counter_open_close.res" id="5_kxvj4"]
+[ext_resource type="Material" uid="uid://ct2g88wfiayne" path="res://assets/materials/kitchen_counter_wood.tres" id="6_wood_material"]
+
+[sub_resource type="Animation" id="Animation_kgq20"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Single door:rotation:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-1.5708, 0, 0, 0.0666667, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Single door:rotation:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Single door:rotation:z")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-1.5708, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_h2ke2"]
+_data = {
+&"RESET": SubResource("Animation_kgq20"),
+&"container_counter_open_close": ExtResource("5_kxvj4")
+}
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aq6tx"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ssbmg"]
+material = SubResource("StandardMaterial3D_aq6tx")
+
+[node name="ContainerCounterVisual" type="Node3D" unique_id=1480866298]
+script = ExtResource("1_ks6j2")
+
+[node name="Counter_solid" parent="." unique_id=586636026 instance=ExtResource("1_0rd6n")]
+transform = Transform3D(1.65, 0, 0, 0, 1.5, 0, 0, 0, 1.65, 0, 0, 0)
+
+[node name="Counter_hole" parent="." unique_id=1977954399 instance=ExtResource("2_q3sa4")]
+transform = Transform3D(1.65, 0, 0, 0, -6.55671e-08, 1.65, 0, -1.5, -7.21238e-08, 0, 0.68, 0.63)
+
+[node name="Single door" parent="." unique_id=60178436 instance=ExtResource("3_3g8va")]
+transform = Transform3D(-9.299754e-06, 2.159, 0, 9.299754e-06, 2.8292244e-11, 1.55, 2.569, 7.815558e-06, -5.6109843e-06, 0, 1.294, -0.406)
+rotation_order = 1
+
+[node name="Sprite3D" type="Sprite3D" parent="Single door" unique_id=360000708]
+transform = Transform3D(-9.00791e-09, -0.14, 7.85689e-17, 0.14, -9.00791e-09, -6.5322e-09, 6.5322e-09, -1.12147e-15, 0.14, 0.164, 0, 0.033)
+texture = ExtResource("4_2cnno")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=733208154]
+reset_on_save = false
+libraries/ = SubResource("AnimationLibrary_h2ke2")
+
+[node name="Black" type="MeshInstance3D" parent="." unique_id=91256782]
+transform = Transform3D(0.683325, 0, 0, 0, 1, 0, 0, 0, 0.512203, 0, 1.268, 0)
+mesh = SubResource("PlaneMesh_ssbmg")
+
+[node name="Counter_003" parent="Counter_solid" index="0"]
+material_override = ExtResource("6_wood_material")
+
+[node name="Counter_001" parent="Counter_hole" index="0"]
+material_override = ExtResource("6_wood_material")

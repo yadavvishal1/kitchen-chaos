@@ -2,14 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://dm4v65w4xeqo5" path="res://scenes/counters/base_counter.tscn" id="1_pdavd"]
 [ext_resource type="Script" uid="uid://ccoch6ljr0gm3" path="res://scripts/counters/delivery_counter.gd" id="2_74h00"]
-[ext_resource type="PackedScene" uid="uid://b3ahmp5ivj006" path="res://scenes/SceneVisuals/CountersVisuals/DeliveryCounter_Visual.tscn" id="2_gg0qr"]
-[ext_resource type="Material" uid="uid://cxp0341xtep21" path="res://Assets/Materials/selected.tres" id="3_okx0v"]
+[ext_resource type="PackedScene" uid="uid://b3ahmp5ivj006" path="res://scenes/scene_visuals/counters_visuals/delivery_counter_visual.tscn" id="2_gg0qr"]
+[ext_resource type="Material" uid="uid://cxp0341xtep21" path="res://assets/materials/selected.tres" id="3_okx0v"]
 [ext_resource type="Shader" uid="uid://4jvadxpuqux8" path="res://shaders/moving_visual_shader.tres" id="5_jpxxh"]
-[ext_resource type="Texture2D" uid="uid://dnue3dpkypt41" path="res://Assets/Textures/Arrow.png" id="6_tw6mu"]
+[ext_resource type="Texture2D" uid="uid://c082cp8neeocq" path="res://assets/textures/arrow.png" id="6_tw6mu"]
 [ext_resource type="Script" uid="uid://00neivunef8q" path="res://scripts/ui/delivery_result_ui.gd" id="7_40irn"]
-[ext_resource type="Texture2D" uid="uid://mwhenmxqsirc" path="res://Assets/Textures/DeliverySuccessBG.png" id="7_uxrb8"]
-[ext_resource type="Texture2D" uid="uid://co1rtpbfqu1s6" path="res://Assets/Textures/Tick_Border.png" id="8_crw01"]
-[ext_resource type="Texture2D" uid="uid://dagqt1kbeftts" path="res://Assets/Textures/Cross.png" id="9_4m8ab"]
+[ext_resource type="Texture2D" uid="uid://mwhenmxqsirc" path="res://assets/textures/delivery_success_bg.png" id="7_uxrb8"]
+[ext_resource type="Texture2D" uid="uid://b6a86cu1mofpk" path="res://assets/textures/tick_border.png" id="8_crw01"]
+[ext_resource type="Texture2D" uid="uid://bwl4jhs8cfucq" path="res://assets/textures/cross.png" id="9_4m8ab"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_s5tn0"]
 render_priority = 0

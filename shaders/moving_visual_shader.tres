@@ -1,6 +1,6 @@
 [gd_resource type="VisualShader" format=3 uid="uid://4jvadxpuqux8"]
 
-[ext_resource type="Texture2D" uid="uid://dh4bdcspe4msm" path="res://Assets/Textures/Icons/MeatPattyBurned.png" id="1_ubvon"]
+[ext_resource type="Texture2D" uid="uid://dh4bdcspe4msm" path="res://assets/textures/icons/meat_patty_burned.png" id="1_ubvon"]
 
 [sub_resource type="VisualShaderNodeInput" id="VisualShaderNodeInput_h7mw0"]
 input_name = "time"

@@ -2,8 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://dm4v65w4xeqo5" path="res://scenes/counters/base_counter.tscn" id="1_g80g7"]
 [ext_resource type="Script" uid="uid://bkmqbea05e652" path="res://scripts/counters/clear_counter.gd" id="2_doalx"]
-[ext_resource type="PackedScene" uid="uid://7u4h0s6nhvcl" path="res://scenes/SceneVisuals/CountersVisuals/clear_counter_visuals.tscn" id="2_uxebv"]
-[ext_resource type="PackedScene" uid="uid://2gwbkon4o6t6" path="res://scenes/SceneVisuals/CountersVisuals/counter_visuals_selected.tscn" id="3_eyd7x"]
+[ext_resource type="PackedScene" uid="uid://7u4h0s6nhvcl" path="res://scenes/scene_visuals/counters_visuals/clear_counter_visuals.tscn" id="2_uxebv"]
+[ext_resource type="PackedScene" uid="uid://2gwbkon4o6t6" path="res://scenes/scene_visuals/counters_visuals/counter_visuals_selected.tscn" id="3_eyd7x"]
 
 [node name="ClearCounter" unique_id=1697996750 node_paths=PackedStringArray("selected_counter_visual") instance=ExtResource("1_g80g7")]
 script = ExtResource("2_doalx")

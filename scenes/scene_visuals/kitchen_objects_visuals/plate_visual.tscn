@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://coxc61aosodob"]
+
+[ext_resource type="PackedScene" uid="uid://w7386khse58g" path="res://assets/meshes/plate.fbx" id="1_7ww8c"]
+
+[node name="PlateVisual" type="Node3D" unique_id=2038978779]
+
+[node name="Plate" parent="." unique_id=576504384 instance=ExtResource("1_7ww8c")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)

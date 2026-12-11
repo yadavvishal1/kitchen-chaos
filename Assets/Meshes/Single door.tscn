@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://c25j4lc8a222e"]
-
-[ext_resource type="PackedScene" uid="uid://snjmtauu08xs" path="res://Assets/Meshes/FBX's/Single door.fbx" id="1_26m6c"]
-
-[node name="Single door" unique_id=1434620453 instance=ExtResource("1_26m6c")]
-
-[node name="Counter_004" parent="." index="0" unique_id=403587594]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)

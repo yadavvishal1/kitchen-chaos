@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="KitchenObjectsResource" format=3 uid="uid://b0hpu03x2v6dy"]
 
-[ext_resource type="Texture2D" uid="uid://dmi7al4rol3fk" path="res://Assets/Textures/Icons/CheeseBlock.png" id="1_uqoyd"]
+[ext_resource type="Texture2D" uid="uid://dmi7al4rol3fk" path="res://assets/textures/icons/cheese_block.png" id="1_uqoyd"]
 [ext_resource type="Script" uid="uid://ddtsyp5t7rs05" path="res://scripts/resources/kitchen_objects_res.gd" id="3_yuoq2"]
 
 [resource]

@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ct2g88wfiayne"]
+
+[ext_resource type="Texture2D" uid="uid://d2oui2kdukw4d" path="res://assets/meshes/textures/kitchen_counter_albedo_transparency.png" id="1_ycfut"]
+[ext_resource type="Texture2D" uid="uid://dfpyslskwuk1m" path="res://assets/meshes/textures/kitchen_counter_normal.png" id="2_bnnyh"]
+
+[resource]
+resource_name = "Kitchen Counter"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_ycfut")
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.0
+normal_texture = ExtResource("2_bnnyh")

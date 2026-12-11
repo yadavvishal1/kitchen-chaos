@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cqxkpl3kffuce"]
 
 [ext_resource type="PackedScene" uid="uid://cujp26t32rxu0" path="res://scenes/counters/counter_backup.tscn" id="1_3jd67"]
-[ext_resource type="PackedScene" uid="uid://c5a72a38ulq6x" path="res://scenes/SceneVisuals/CountersVisuals/container_counter_visual.tscn" id="2_q3wfn"]
+[ext_resource type="PackedScene" uid="uid://c5a72a38ulq6x" path="res://scenes/scene_visuals/counters_visuals/container_counter_visual.tscn" id="2_q3wfn"]
 
 [node name="Container Counter" unique_id=1327049296 instance=ExtResource("1_3jd67")]
 
