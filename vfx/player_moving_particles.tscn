@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://buq5wmtibrfgv"]
+[gd_scene format=3 uid="uid://buq5wmtibrfgv"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a6osc"]
 emission = Color(0.542969, 0.542969, 0.542969, 1)
@@ -62,9 +62,9 @@ func set_particles_amount(_amount: int) -> void:
 		#process_material = material  # Reassign to update
 "
 
-[node name="PlayerMovingParticles" type="Node3D"]
+[node name="PlayerMovingParticles" type="Node3D" unique_id=1785705071]
 
-[node name="GPUParticles3D" type="GPUParticles3D" parent="."]
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=580025110]
 material_override = SubResource("StandardMaterial3D_a6osc")
 emitting = false
 amount = 1

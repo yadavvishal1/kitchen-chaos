@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://5c4quy5os7pp"]
+[gd_scene format=3 uid="uid://5c4quy5os7pp"]
 
 [ext_resource type="PackedScene" uid="uid://dm4v65w4xeqo5" path="res://scenes/counters/base_counter.tscn" id="1_pdavd"]
 [ext_resource type="Script" uid="uid://ccoch6ljr0gm3" path="res://scripts/counters/delivery_counter.gd" id="2_74h00"]
@@ -127,32 +127,32 @@ _data = {
 &"pop_up": SubResource("Animation_rfwmo")
 }
 
-[node name="DeliveryCounter" node_paths=PackedStringArray("selected_counter_visual") instance=ExtResource("1_pdavd")]
+[node name="DeliveryCounter" unique_id=293636453 node_paths=PackedStringArray("selected_counter_visual") instance=ExtResource("1_pdavd")]
 script = ExtResource("2_74h00")
 selected_counter_visual = NodePath("Selected")
 
-[node name="DeliveryCounterVisual" parent="." index="0" instance=ExtResource("2_gg0qr")]
+[node name="DeliveryCounterVisual" parent="." index="0" unique_id=406856209 instance=ExtResource("2_gg0qr")]
 
-[node name="Selected" parent="." index="1" instance=ExtResource("2_gg0qr")]
+[node name="Selected" parent="." index="1" unique_id=873899081 instance=ExtResource("2_gg0qr")]
 visible = false
 
-[node name="Counter" parent="Selected/Kitchen Counter" index="0"]
+[node name="Counter" parent="Selected/Kitchen Counter" index="0" unique_id=2076995162]
 surface_material_override/0 = ExtResource("3_okx0v")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." index="4"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." index="4" unique_id=836703081]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 1.26188, 0)
 mesh = SubResource("PlaneMesh_8oi7l")
 skeleton = NodePath("../KitchenObjectParent")
 
-[node name="DeliveryResultTexture" type="Sprite3D" parent="." index="5"]
+[node name="DeliveryResultTexture" type="Sprite3D" parent="." index="5" unique_id=1528935592]
 transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, 1.54121, 3, -0.913054)
 billboard = 1
 
-[node name="SubViewport" type="SubViewport" parent="DeliveryResultTexture" index="0"]
+[node name="SubViewport" type="SubViewport" parent="DeliveryResultTexture" index="0" unique_id=1462841465]
 transparent_bg = true
 size = Vector2i(1024, 1024)
 
-[node name="DeliveryResultUI" type="Control" parent="DeliveryResultTexture/SubViewport" index="0" node_paths=PackedStringArray("delivery_counter", "background_image", "icon_image", "message_text", "animation_player")]
+[node name="DeliveryResultUI" type="Control" parent="DeliveryResultTexture/SubViewport" index="0" unique_id=19044184 node_paths=PackedStringArray("delivery_counter", "background_image", "icon_image", "message_text", "animation_player")]
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -172,7 +172,7 @@ success_sprite = ExtResource("8_crw01")
 failed_sprite = ExtResource("9_4m8ab")
 animation_player = NodePath("../../AnimationPlayer")
 
-[node name="BG" type="TextureRect" parent="DeliveryResultTexture/SubViewport/DeliveryResultUI" index="0"]
+[node name="BG" type="TextureRect" parent="DeliveryResultTexture/SubViewport/DeliveryResultUI" index="0" unique_id=563761451]
 modulate = Color(0.3325, 0.95, 0.3325, 1)
 layout_mode = 1
 anchors_preset = 8
@@ -190,7 +190,7 @@ texture = ExtResource("7_uxrb8")
 expand_mode = 1
 stretch_mode = 3
 
-[node name="Control" type="Control" parent="DeliveryResultTexture/SubViewport/DeliveryResultUI" index="1"]
+[node name="Control" type="Control" parent="DeliveryResultTexture/SubViewport/DeliveryResultUI" index="1" unique_id=372513401]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -204,7 +204,7 @@ offset_bottom = 64.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="IconImage" type="TextureRect" parent="DeliveryResultTexture/SubViewport/DeliveryResultUI/Control" index="0"]
+[node name="IconImage" type="TextureRect" parent="DeliveryResultTexture/SubViewport/DeliveryResultUI/Control" index="0" unique_id=1333755804]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -221,7 +221,7 @@ texture = ExtResource("8_crw01")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Text" type="Label" parent="DeliveryResultTexture/SubViewport/DeliveryResultUI" index="2"]
+[node name="Text" type="Label" parent="DeliveryResultTexture/SubViewport/DeliveryResultUI" index="2" unique_id=2018911496]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -238,10 +238,8 @@ text = "Delivery
 Success"
 label_settings = SubResource("LabelSettings_mjcpm")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="DeliveryResultTexture" index="1"]
-libraries = {
-"": SubResource("AnimationLibrary_174qc")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="DeliveryResultTexture" index="1" unique_id=1043640603]
+libraries/ = SubResource("AnimationLibrary_174qc")
 
 [editable path="Selected"]
 [editable path="Selected/Kitchen Counter"]

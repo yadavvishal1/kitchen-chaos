@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dfpsxj0447bxg"]
+[gd_scene format=3 uid="uid://dfpsxj0447bxg"]
 
 [ext_resource type="Texture2D" uid="uid://dyyym55yw1dvh" path="res://Assets/Textures/White_1x1.png" id="1_njf1e"]
 [ext_resource type="Script" uid="uid://ckp23q2dx2qnr" path="res://scripts/ui/progress_bar_ui.gd" id="2_hauj4"]
 
-[node name="ProgressBarUI" type="TextureProgressBar"]
+[node name="ProgressBarUI" type="TextureProgressBar" unique_id=2117225656]
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0

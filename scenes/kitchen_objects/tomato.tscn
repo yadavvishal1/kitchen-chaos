@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=4 uid="uid://dnr5mexo7e3id"]
+[gd_scene format=4 uid="uid://dnr5mexo7e3id"]
 
 [ext_resource type="Material" uid="uid://c2c3wb3ci73p8" path="res://Assets/Materials/Tomato.tres" id="1_1kv4s"]
 [ext_resource type="Script" uid="uid://g25smpy5k0kw" path="res://scripts/kitchen_object.gd" id="1_6d5oe"]
@@ -38,11 +38,10 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_cqvvi")
 
-[node name="Tomato" type="Node3D"]
+[node name="Tomato" type="Node3D" unique_id=653630564]
 script = ExtResource("1_6d5oe")
 kitchen_object_res = ExtResource("2_thh4w")
 
-[node name="TomatoVisual" type="MeshInstance3D" parent="."]
+[node name="TomatoVisual" type="MeshInstance3D" parent="." unique_id=753007233]
 transform = Transform3D(4.26, 0, 0, 0, 4.26, 0, 0, 0, 4.26, 0, 0, 0)
 mesh = SubResource("ArrayMesh_7jnl3")
-skeleton = NodePath("")

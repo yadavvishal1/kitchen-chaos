@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://d2i33e88d6plv"]
+[gd_scene format=3 uid="uid://d2i33e88d6plv"]
 
 [ext_resource type="PackedScene" uid="uid://dm4v65w4xeqo5" path="res://scenes/counters/base_counter.tscn" id="1_gdfi5"]
 [ext_resource type="Script" uid="uid://csncshqoodkbf" path="res://scripts/counters/container_counter.gd" id="2_i1g2a"]
@@ -59,43 +59,41 @@ albedo_color = Color(0, 0, 0, 1)
 [sub_resource type="PlaneMesh" id="PlaneMesh_ssbmg"]
 material = SubResource("StandardMaterial3D_aq6tx")
 
-[node name="ContainerCounter" node_paths=PackedStringArray("selected_counter_visual") instance=ExtResource("1_gdfi5")]
+[node name="ContainerCounter" unique_id=1586309819 node_paths=PackedStringArray("selected_counter_visual") instance=ExtResource("1_gdfi5")]
 script = ExtResource("2_i1g2a")
 kitchen_object_res = ExtResource("3_eoapi")
 selected_counter_visual = NodePath("ContainerCounterVisualSelected")
 
-[node name="ContainerCounterVisual" parent="." index="0" instance=ExtResource("2_uolmo")]
+[node name="ContainerCounterVisual" parent="." index="0" unique_id=1174662135 instance=ExtResource("2_uolmo")]
 
-[node name="ContainerCounterVisualSelected" type="Node3D" parent="." index="1"]
+[node name="ContainerCounterVisualSelected" type="Node3D" parent="." index="1" unique_id=1925335698]
 transform = Transform3D(1.01, 0, 0, 0, 1.01, 0, 0, 0, 1.01, 0, 0, 0)
 visible = false
 script = ExtResource("4_rp5vb")
 
-[node name="Counter_solid" parent="ContainerCounterVisualSelected" index="0" instance=ExtResource("4_ax1ep")]
+[node name="Counter_solid" parent="ContainerCounterVisualSelected" index="0" unique_id=2079572490 instance=ExtResource("4_ax1ep")]
 transform = Transform3D(1.65, 0, 0, 0, 1.5, 0, 0, 0, 1.65, 0, 0, 0)
 
-[node name="Counter_003" parent="ContainerCounterVisualSelected/Counter_solid" index="0"]
+[node name="Counter_003" parent="ContainerCounterVisualSelected/Counter_solid" index="0" unique_id=1554868180]
 surface_material_override/0 = ExtResource("3_ka05q")
 
-[node name="Counter_hole" parent="ContainerCounterVisualSelected" index="1" instance=ExtResource("6_x27bl")]
+[node name="Counter_hole" parent="ContainerCounterVisualSelected" index="1" unique_id=239564496 instance=ExtResource("6_x27bl")]
 transform = Transform3D(1.65, 0, 0, 0, -6.55671e-08, 1.65, 0, -1.5, -7.21238e-08, 0, 0.68, 0.63)
 
-[node name="Counter_001" parent="ContainerCounterVisualSelected/Counter_hole" index="0"]
+[node name="Counter_001" parent="ContainerCounterVisualSelected/Counter_hole" index="0" unique_id=1793423059]
 surface_material_override/0 = ExtResource("3_ka05q")
 
-[node name="Single door" parent="ContainerCounterVisualSelected" index="2" instance=ExtResource("7_6l67l")]
-transform = Transform3D(-9.29975e-06, 2.159, 0, 9.29975e-06, 2.82922e-11, 1.55, 2.569, 7.81556e-06, -5.61098e-06, 0, 1.294, -0.406)
+[node name="Single door" parent="ContainerCounterVisualSelected" index="2" unique_id=276487591 instance=ExtResource("7_6l67l")]
+transform = Transform3D(-9.299754e-06, 2.159, 0, 9.299754e-06, 2.8292244e-11, 1.55, 2.569, 7.815558e-06, -5.6109843e-06, 0, 1.294, -0.406)
 rotation_order = 1
 
-[node name="Counter_004" parent="ContainerCounterVisualSelected/Single door" index="0"]
+[node name="Counter_004" parent="ContainerCounterVisualSelected/Single door" index="0" unique_id=403587594]
 surface_material_override/0 = ExtResource("3_ka05q")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="ContainerCounterVisualSelected" index="3"]
-libraries = {
-"": SubResource("AnimationLibrary_h2ke2")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="ContainerCounterVisualSelected" index="3" unique_id=595878126]
+libraries/ = SubResource("AnimationLibrary_h2ke2")
 
-[node name="Black" type="MeshInstance3D" parent="ContainerCounterVisualSelected" index="4"]
+[node name="Black" type="MeshInstance3D" parent="ContainerCounterVisualSelected" index="4" unique_id=719665263]
 transform = Transform3D(0.683325, 0, 0, 0, 1, 0, 0, 0, 0.512203, 0, 1.268, 0)
 mesh = SubResource("PlaneMesh_ssbmg")
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="RecipeRes" load_steps=5 format=3 uid="uid://dewhdb7d71h4l"]
+[gd_resource type="Resource" script_class="RecipeRes" format=3 uid="uid://dewhdb7d71h4l"]
 
 [ext_resource type="Script" uid="uid://ddtsyp5t7rs05" path="res://scripts/resources/kitchen_objects_res.gd" id="1_ujitt"]
 [ext_resource type="Script" uid="uid://ckf8ic10s171u" path="res://scripts/resources/recipe_res.gd" id="1_vyu48"]

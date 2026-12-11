@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dck4wgree8ynh"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dck4wgree8ynh"]
 
 [ext_resource type="Texture2D" uid="uid://b4ok23yyv706p" path="res://Assets/Textures/GradientVertical.png" id="1_6iyx7"]
 

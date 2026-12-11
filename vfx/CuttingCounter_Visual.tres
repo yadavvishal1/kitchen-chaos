@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=14 format=3 uid="uid://bplkikho4yivy"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://bplkikho4yivy"]
 
 [ext_resource type="Texture2D" uid="uid://7l3r1t83w2gv" path="res://vfx/slash_vfx/frame0000.png" id="1_pkcbb"]
 [ext_resource type="Texture2D" uid="uid://cvdy7n78y35ho" path="res://vfx/slash_vfx/frame0001.png" id="2_74whq"]
@@ -56,7 +56,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("13_6vre2")
 }],
-"loop": true,
+"loop": 1,
 "name": &"slash",
 "speed": 60.0
 }]

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="RecipeListRes" load_steps=7 format=3 uid="uid://dhyy7ci8oymbr"]
+[gd_resource type="Resource" script_class="RecipeListRes" format=3 uid="uid://dhyy7ci8oymbr"]
 
 [ext_resource type="Script" uid="uid://ckf8ic10s171u" path="res://scripts/resources/recipe_res.gd" id="1_vjhrt"]
 [ext_resource type="Resource" uid="uid://bmvefsy682xuv" path="res://resources/recipe_res/cheese_burger.tres" id="2_gkm0v"]

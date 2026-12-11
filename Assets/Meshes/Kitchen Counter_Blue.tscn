@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=4 uid="uid://cu6gwrbb1ojxt"]
+[gd_scene format=4 uid="uid://cu6gwrbb1ojxt"]
 
 [ext_resource type="PackedScene" uid="uid://bdyko4bir121g" path="res://Assets/Meshes/FBX's/Kitchen Counter.fbx" id="1_5o0n0"]
 [ext_resource type="Material" uid="uid://oimcrkg0lxcm" path="res://Assets/Materials/Kitchen Counter_Blue.tres" id="2_jxlb1"]
@@ -37,7 +37,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_lb0dk")
 
-[node name="Kitchen Counter_Wood" instance=ExtResource("1_5o0n0")]
+[node name="Kitchen Counter_Wood" unique_id=618824358 instance=ExtResource("1_5o0n0")]
 
-[node name="Counter" parent="." index="0"]
+[node name="Counter" parent="." index="0" unique_id=2076995162]
 mesh = SubResource("ArrayMesh_44drk")

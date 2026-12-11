@@ -1,7 +1,7 @@
-[gd_scene load_steps=6 format=4 uid="uid://7u4h0s6nhvcl"]
+[gd_scene format=4 uid="uid://7u4h0s6nhvcl"]
 
-[ext_resource type="Texture2D" uid="uid://beug62m6l38yg" path="res://Assets/Meshes/Textures/Kitchen Counter_AlbedoTransparency.png" id="1_iwt8x"]
-[ext_resource type="Texture2D" uid="uid://dw5dbmupww3gm" path="res://Assets/Meshes/Textures/Kitchen Counter_Normal.png" id="2_5tlxk"]
+[ext_resource type="Texture2D" uid="uid://d2oui2kdukw4d" path="res://Assets/Meshes/textures/Kitchen Counter_AlbedoTransparency.png" id="1_iwt8x"]
+[ext_resource type="Texture2D" uid="uid://dfpyslskwuk1m" path="res://Assets/Meshes/textures/Kitchen Counter_Normal.png" id="2_5tlxk"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_skfbj"]
 resource_local_to_scene = true
@@ -47,9 +47,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rpcu8")
 
-[node name="ClearCounterVisuals" type="Node3D"]
+[node name="ClearCounterVisuals" type="Node3D" unique_id=901318585]
 
-[node name="KitchenCounter" type="MeshInstance3D" parent="."]
+[node name="KitchenCounter" type="MeshInstance3D" parent="." unique_id=761198361]
 transform = Transform3D(1.65, 0, 0, 0, 1.5, 0, 0, 0, 1.65, 0, 0, 0)
 mesh = SubResource("ArrayMesh_5jtvc")
-skeleton = NodePath("")

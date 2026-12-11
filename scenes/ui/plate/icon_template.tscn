@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://bl1v2if06h0dw"]
+[gd_scene format=3 uid="uid://bl1v2if06h0dw"]
 
 [ext_resource type="Texture2D" uid="uid://ccuvrpsvk27hg" path="res://Assets/Textures/Icons/Bread.png" id="1_jshn0"]
 [ext_resource type="Script" uid="uid://dpjcgg6vxj56i" path="res://scripts/ui/plate_icon_single_ui.gd" id="1_vj0or"]
@@ -10,7 +10,7 @@ corner_radius_top_right = 1024
 corner_radius_bottom_right = 1024
 corner_radius_bottom_left = 1024
 
-[node name="IconTemplate" type="PanelContainer" node_paths=PackedStringArray("texture_rect")]
+[node name="IconTemplate" type="PanelContainer" unique_id=1484634609 node_paths=PackedStringArray("texture_rect")]
 custom_minimum_size = Vector2(256, 256)
 offset_right = 256.0
 offset_bottom = 256.0
@@ -18,7 +18,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_pvawe")
 script = ExtResource("1_vj0or")
 texture_rect = NodePath("Icon")
 
-[node name="Icon" type="TextureRect" parent="."]
+[node name="Icon" type="TextureRect" parent="." unique_id=2042753200]
 layout_mode = 2
 texture = ExtResource("1_jshn0")
 stretch_mode = 3

@@ -1,9 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://632lptec70hu"]
+[gd_scene format=3 uid="uid://632lptec70hu"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_tqtxp"]
 font_size = 35
 
-[node name="LoadingScene" type="Control"]
+[node name="LoadingScene" type="Control" unique_id=1035781091]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +11,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1467824802]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,7 +20,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="Loading Text" type="Label" parent="."]
+[node name="Loading Text" type="Label" parent="." unique_id=276492493]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5

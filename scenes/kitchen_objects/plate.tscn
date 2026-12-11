@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=3 uid="uid://br2245wit7bwo"]
+[gd_scene format=3 uid="uid://br2245wit7bwo"]
 
 [ext_resource type="Script" uid="uid://6tj7am7pscsy" path="res://scripts/plate_kitchen_object.gd" id="1_df263"]
 [ext_resource type="Resource" uid="uid://dgt01xdop1ycw" path="res://resources/kitchen_objects_resources/plate.tres" id="2_gyx6m"]
@@ -21,26 +21,26 @@
 [ext_resource type="Script" uid="uid://bpg7ckqeyxsu6" path="res://scripts/ui/plate_icon_ui.gd" id="19_c8528"]
 [ext_resource type="PackedScene" uid="uid://bl1v2if06h0dw" path="res://scenes/ui/plate/icon_template.tscn" id="20_uy6gv"]
 
-[node name="Plate" type="Node3D"]
+[node name="Plate" type="Node3D" unique_id=1588504924]
 script = ExtResource("1_df263")
 valid_kitchen_object_res_array = Array[ExtResource("2_ubypk")]([ExtResource("3_kbuds"), ExtResource("4_dtfn7"), ExtResource("5_nba8q"), ExtResource("6_t627c"), ExtResource("7_gi8ry"), ExtResource("8_6dqmq")])
 kitchen_object_res = ExtResource("2_gyx6m")
 
-[node name="PlateVisual" parent="." instance=ExtResource("3_2gxud")]
+[node name="PlateVisual" parent="." unique_id=2032752660 instance=ExtResource("3_2gxud")]
 
-[node name="PlateCompleteVisual" parent="." node_paths=PackedStringArray("plate_kitchen_object") instance=ExtResource("11_vqvnj")]
+[node name="PlateCompleteVisual" parent="." unique_id=1666661495 node_paths=PackedStringArray("plate_kitchen_object") instance=ExtResource("11_vqvnj")]
 kitchen_object_res_kitchen_object_list = Array[ExtResource("12_7qs2k")]([ExtResource("13_ngml2"), ExtResource("14_0lo2y"), ExtResource("15_m7e70"), ExtResource("16_nkxam"), ExtResource("17_u2o0d"), ExtResource("18_hxwr8")])
 plate_kitchen_object = NodePath("..")
 
-[node name="Sprite3D" type="Sprite3D" parent="."]
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=362240527]
 transform = Transform3D(0.16, 0, 0, 0, 0.16, 0, 0, 0, 0.16, 0, 1, 0)
 billboard = 1
 
-[node name="SubViewport" type="SubViewport" parent="Sprite3D"]
+[node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=286382102]
 transparent_bg = true
 size = Vector2i(1000, 1000)
 
-[node name="Grid" type="Control" parent="Sprite3D/SubViewport"]
+[node name="Grid" type="Control" parent="Sprite3D/SubViewport" unique_id=1747458841]
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -54,7 +54,7 @@ offset_bottom = -500.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Container" type="GridContainer" parent="Sprite3D/SubViewport/Grid" node_paths=PackedStringArray("plate_kitchen_object")]
+[node name="Container" type="GridContainer" parent="Sprite3D/SubViewport/Grid" unique_id=95801848 node_paths=PackedStringArray("plate_kitchen_object")]
 layout_mode = 0
 offset_right = 816.0
 offset_bottom = 492.0

@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://dkah4js6xrjt8"]
+[gd_scene format=3 uid="uid://dkah4js6xrjt8"]
 
 [ext_resource type="PackedScene" uid="uid://68e2p652k7e6" path="res://Assets/Meshes/Kitchen Counter_Wood.tscn" id="1_q83bi"]
 [ext_resource type="Script" uid="uid://h0ps84nvywjh" path="res://scripts/counters/stove_counter_visual.gd" id="1_s8cbn"]
@@ -69,29 +69,29 @@ billboard_keep_scale = true
 [sub_resource type="QuadMesh" id="QuadMesh_0hx7b"]
 material = SubResource("StandardMaterial3D_lfe3c")
 
-[node name="StoveCounterVisual" type="Node3D" node_paths=PackedStringArray("stove_on_visual", "sizzling_particles")]
+[node name="StoveCounterVisual" type="Node3D" unique_id=1118115965 node_paths=PackedStringArray("stove_on_visual", "sizzling_particles")]
 script = ExtResource("1_s8cbn")
 stove_on_visual = NodePath("StoveOnVisual")
 sizzling_particles = NodePath("SizzlingParticles")
 
-[node name="Kitchen Counter_Wood" parent="." instance=ExtResource("1_q83bi")]
+[node name="Kitchen Counter_Wood" parent="." unique_id=1369751627 instance=ExtResource("1_q83bi")]
 transform = Transform3D(1.65, 0, 0, 0, 1.5, 0, 0, 0, 1.65, 0, 0, 0)
 
-[node name="Stove" parent="." instance=ExtResource("2_styd5")]
+[node name="Stove" parent="." unique_id=1554999173 instance=ExtResource("2_styd5")]
 transform = Transform3D(1.67, 0, 0, 0, 1.67, 0, 0, 0, 1.67, 0.043, 1.431, 0.07)
 
-[node name="Frying Pan" parent="." instance=ExtResource("3_4jx3g")]
+[node name="Frying Pan" parent="." unique_id=1325366615 instance=ExtResource("3_4jx3g")]
 transform = Transform3D(1.37924, 0, 1.44834, 0, 2, 0, -1.44834, 0, 1.37924, 0.048, 1.375, 0)
 
-[node name="StoveOnVisual" type="Node3D" parent="."]
+[node name="StoveOnVisual" type="Node3D" parent="." unique_id=1192251488]
 transform = Transform3D(0.834, 0, 0, 0, 0.921, 0, 0, 0, 1, 0.047, 1.395, -0.039)
 visible = false
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="StoveOnVisual"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StoveOnVisual" unique_id=403675506]
 transform = Transform3D(1.00357, 0, 0, 0, 1.00357, 0, 0, 0, 1.00357, 0, 0, 0)
 mesh = SubResource("QuadMesh_n3ki0")
 
-[node name="SizzlingParticles" type="GPUParticles3D" parent="."]
+[node name="SizzlingParticles" type="GPUParticles3D" parent="." unique_id=1560262127]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.43, 0)
 visible = false
 amount = 20

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="AudioClipRefRes" load_steps=24 format=3 uid="uid://cnpj1ytpo7ohk"]
+[gd_resource type="Resource" script_class="AudioClipRefRes" format=3 uid="uid://cnpj1ytpo7ohk"]
 
 [ext_resource type="AudioStream" uid="uid://d1mkdifmwc2sp" path="res://Assets/Sounds/SFX/SFX_chop01.wav" id="1_w1ikb"]
 [ext_resource type="AudioStream" uid="uid://dk7c4lbs3y3tj" path="res://Assets/Sounds/SFX/SFX_chop02.wav" id="2_ch11r"]

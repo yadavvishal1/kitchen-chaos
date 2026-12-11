@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="RecipeRes" load_steps=6 format=3 uid="uid://bmvefsy682xuv"]
+[gd_resource type="Resource" script_class="RecipeRes" format=3 uid="uid://bmvefsy682xuv"]
 
 [ext_resource type="Script" uid="uid://ddtsyp5t7rs05" path="res://scripts/resources/kitchen_objects_res.gd" id="1_qqybe"]
 [ext_resource type="Resource" uid="uid://30pu7m186ddb" path="res://resources/kitchen_objects_resources/meat_patty_cooked.tres" id="2_nsl3y"]

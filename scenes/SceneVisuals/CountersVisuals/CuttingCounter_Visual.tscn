@@ -1,7 +1,7 @@
-[gd_scene load_steps=12 format=4 uid="uid://dvjkw11twuo1d"]
+[gd_scene format=4 uid="uid://dvjkw11twuo1d"]
 
-[ext_resource type="Texture2D" uid="uid://beug62m6l38yg" path="res://Assets/Meshes/Textures/Kitchen Counter_AlbedoTransparency.png" id="1_fgr7s"]
-[ext_resource type="Texture2D" uid="uid://dw5dbmupww3gm" path="res://Assets/Meshes/Textures/Kitchen Counter_Normal.png" id="2_3fa24"]
+[ext_resource type="Texture2D" uid="uid://d2oui2kdukw4d" path="res://Assets/Meshes/textures/Kitchen Counter_AlbedoTransparency.png" id="1_fgr7s"]
+[ext_resource type="Texture2D" uid="uid://dfpyslskwuk1m" path="res://Assets/Meshes/textures/Kitchen Counter_Normal.png" id="2_3fa24"]
 [ext_resource type="PackedScene" uid="uid://c8sqwp6j8c66g" path="res://Assets/Meshes/Chopping Board.fbx" id="3_vcetd"]
 [ext_resource type="PackedScene" uid="uid://cfr425r34bkpw" path="res://Assets/Meshes/Knife.fbx" id="4_dl5k7"]
 [ext_resource type="SpriteFrames" uid="uid://bplkikho4yivy" path="res://vfx/CuttingCounter_Visual.tres" id="5_m83ev"]
@@ -120,29 +120,26 @@ _data = {
 &"cutting_counter_cut": ExtResource("5_vg4ps")
 }
 
-[node name="CuttingCounterVisual" type="Node3D"]
+[node name="CuttingCounterVisual" type="Node3D" unique_id=1780842193]
 
-[node name="Kitchen Counter" type="Node3D" parent="."]
+[node name="Kitchen Counter" type="Node3D" parent="." unique_id=1814506385]
 transform = Transform3D(1.65, 0, 0, 0, 1.5, 0, 0, 0, 1.65, 0, 0, 0)
 
-[node name="Counter" type="MeshInstance3D" parent="Kitchen Counter"]
+[node name="Counter" type="MeshInstance3D" parent="Kitchen Counter" unique_id=856981856]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00543338, 0, 0)
 mesh = SubResource("ArrayMesh_rb2fg")
-skeleton = NodePath("")
 
-[node name="Chopping Board" parent="." instance=ExtResource("3_vcetd")]
+[node name="Chopping Board" parent="." unique_id=1532781245 instance=ExtResource("3_vcetd")]
 transform = Transform3D(1.82, 0, 0, 0, 1.82, 0, 0, 0, 1.82, 0, 1.291, 0)
 
-[node name="Knife" parent="." instance=ExtResource("4_dl5k7")]
-transform = Transform3D(-7.09518e-06, 0, -1.96, 0, 1.96, 0, 1.96, 0, -7.09518e-06, -0.327, 1.284, 0.5)
+[node name="Knife" parent="." unique_id=1711312710 instance=ExtResource("4_dl5k7")]
+transform = Transform3D(-7.095181e-06, 0, -1.96, 0, 1.96, 0, 1.96, 0, -7.095181e-06, -0.327, 1.284, 0.5)
 
-[node name="Sprite3D" type="AnimatedSprite3D" parent="Knife"]
-transform = Transform3D(-6.51598e-07, -4.56333e-07, -0.18, 0, -0.18, 4.56333e-07, -0.18, 1.65192e-12, 6.51598e-07, 0.249, 0, -0.21)
+[node name="Sprite3D" type="AnimatedSprite3D" parent="Knife" unique_id=1846653065]
+transform = Transform3D(-6.5159827e-07, -4.563327e-07, -0.18, 0, -0.18, 4.563327e-07, -0.18, 1.6519199e-12, 6.5159827e-07, 0.249, 0, -0.21)
 axis = 1
 sprite_frames = ExtResource("5_m83ev")
 animation = &"slash"
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_r8yjw")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1891942708]
+libraries/ = SubResource("AnimationLibrary_r8yjw")
