@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://gq84qi3upbui"]
 
-[ext_resource type="Material" path="res://assets/materials/floor.material" id="1_widkb"]
+[ext_resource type="Material" uid="uid://dwxonl2lqnkmw" path="res://assets/materials/floor.material" id="1_widkb"]
 [ext_resource type="PackedScene" uid="uid://cm10p530ybs53" path="res://scenes/player/player.tscn" id="2_gu57o"]
 [ext_resource type="Script" uid="uid://dgwfnjk7qkn5q" path="res://scripts/fps_info.gd" id="3_7kgsp"]
 [ext_resource type="PackedScene" uid="uid://d2bye1vffusog" path="res://scenes/counters/container_counter_meat_patty_uncooked.tscn" id="4_6ir3b"]
@@ -35,7 +35,7 @@
 [ext_resource type="Resource" uid="uid://cnpj1ytpo7ohk" path="res://resources/audio_clip_ref_res/audio_clip_ref_res.tres" id="33_meca8"]
 [ext_resource type="Script" uid="uid://bo4mk8l1cmkak" path="res://scripts/kitchen_manager.gd" id="34_2iqgk"]
 [ext_resource type="Material" uid="uid://dck4wgree8ynh" path="res://assets/materials/wall.tres" id="35_pc6wo"]
-[ext_resource type="Material" path="res://assets/materials/black.material" id="36_qsolj"]
+[ext_resource type="Material" uid="uid://b2fdka812j3uy" path="res://assets/materials/black.material" id="36_qsolj"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_hfwyp"]
 
